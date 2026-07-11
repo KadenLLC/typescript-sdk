@@ -8,6 +8,15 @@ Covers:
 - **Tags** — list, get, create, update, delete, auto-paginate
 - **Webhooks** — HMAC-SHA256 signature verification + typed event payloads
 
+## Claude Code plugin
+
+This repo doubles as a [Claude Code](https://code.claude.com) plugin marketplace. Install the `maildesk-sdk` skill to get in-editor guidance for using this SDK (auth, contacts/tags, `bulkCreate` failures, webhook verification, error handling):
+
+```
+/plugin marketplace add KadenLLC/typescript-sdk
+/plugin install maildesk-sdk@maildesk
+```
+
 ## Install
 
 ```bash

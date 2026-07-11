@@ -1,0 +1,12 @@
+{
+  "name": "maildesk-sdk",
+  "description": "Skill for integrating the @maildesk/sdk TypeScript client (contacts, tags, webhooks, errors).",
+  "version": "0.1.0",
+  "author": {
+    "name": "KadenLLC",
+    "url": "https://github.com/KadenLLC"
+  },
+  "homepage": "https://github.com/KadenLLC/typescript-sdk",
+  "license": "MIT",
+  "keywords": ["maildesk", "sdk", "typescript", "email", "webhooks"]
+}
