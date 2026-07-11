@@ -8,6 +8,15 @@ Covers:
 - **Tags** — list, get, create, update, delete, auto-paginate
 - **Webhooks** — HMAC-SHA256 signature verification + typed event payloads
 
+## Claude Code plugin
+
+This repo doubles as a [Claude Code](https://code.claude.com) plugin marketplace. Install the `maildesk-sdk` skill to get in-editor guidance for using this SDK (auth, contacts/tags, `bulkCreate` failures, webhook verification, error handling):
+
+```
+/plugin marketplace add KadenLLC/typescript-sdk
+/plugin install maildesk-sdk@maildesk
+```
+
 ## Install
 
 ```bash
@@ -25,7 +34,7 @@ import { Maildesk } from "@maildesk/sdk";
 
 const client = new Maildesk({
   apiKey: process.env.MAILDESK_API_KEY!,
-  baseUrl: "https://api.maildesk.io",
+  baseUrl: "https://app.maildesk.io",
 });
 
 const contact = await client.contacts.create({
@@ -52,7 +61,7 @@ const client = new Maildesk({ apiKey: "sk_..." });
 | Option      | Type   | Default                    | Notes                                      |
 | ----------- | ------ | -------------------------- | ------------------------------------------ |
 | `apiKey`    | string | —                          | **Required.** Your Maildesk secret key.    |
-| `baseUrl`   | string | `http://localhost:3000`    | Point at your Maildesk deployment.         |
+| `baseUrl`   | string | `https://app.maildesk.io`  | Override to point at a local/staging deployment. |
 | `timeoutMs` | number | `30000`                    | Per-request timeout in milliseconds.       |
 
 ## Contacts
