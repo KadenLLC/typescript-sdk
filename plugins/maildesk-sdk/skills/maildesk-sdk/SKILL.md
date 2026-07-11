@@ -16,12 +16,12 @@ import { Maildesk } from "@maildesk/sdk";
 
 const client = new Maildesk({
   apiKey: process.env.MAILDESK_API_KEY!, // required — sent as a Bearer token
-  baseUrl: "https://api.maildesk.io",     // set this for production
+  baseUrl: "https://app.maildesk.io",     // optional — this is the default
   timeoutMs: 30000,                        // optional, default 30000
 });
 ```
 
-⚠️ **`baseUrl` defaults to `http://localhost:3000`.** Always set it explicitly to `https://api.maildesk.io` (or the target deployment) in real code — omitting it silently points requests at localhost.
+`baseUrl` defaults to `https://app.maildesk.io`, so production code can omit it. Only set it to override the target — e.g. a local or staging Maildesk deployment.
 
 ## Contacts and tags
 

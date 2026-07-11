@@ -9,7 +9,7 @@ import { Maildesk } from "@maildesk/sdk";
 
 const client = new Maildesk({
   apiKey: process.env.MAILDESK_API_KEY!, // required
-  baseUrl: "https://api.maildesk.io",     // default: http://localhost:3000 — set for prod
+  baseUrl: "https://app.maildesk.io",     // optional — default: https://app.maildesk.io
   timeoutMs: 30000,                        // default: 30000
 });
 ```

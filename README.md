@@ -34,7 +34,7 @@ import { Maildesk } from "@maildesk/sdk";
 
 const client = new Maildesk({
   apiKey: process.env.MAILDESK_API_KEY!,
-  baseUrl: "https://api.maildesk.io",
+  baseUrl: "https://app.maildesk.io",
 });
 
 const contact = await client.contacts.create({
@@ -61,7 +61,7 @@ const client = new Maildesk({ apiKey: "sk_..." });
 | Option      | Type   | Default                    | Notes                                      |
 | ----------- | ------ | -------------------------- | ------------------------------------------ |
 | `apiKey`    | string | —                          | **Required.** Your Maildesk secret key.    |
-| `baseUrl`   | string | `http://localhost:3000`    | Point at your Maildesk deployment.         |
+| `baseUrl`   | string | `https://app.maildesk.io`  | Override to point at a local/staging deployment. |
 | `timeoutMs` | number | `30000`                    | Per-request timeout in milliseconds.       |
 
 ## Contacts
